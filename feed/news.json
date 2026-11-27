@@ -1,7 +1,127 @@
 {
-"updated": "2026-11-18T12:27:21.427418+00:00",
-"run_date": "2026-11-18",
+"updated": "2026-11-27T12:31:05.618807+00:00",
+"run_date": "2026-11-27",
 "rows": [
+{
+"date": "2026-11-24",
+"st": "GA",
+"headline": "Columbia County weighs a one-year moratorium on new data-center zoning approvals (Resolution 26-30); full com\u2026",
+"why": "Aimed at new applications while HB 155 text amendments are adopted; White Oak and Pumpkin Center hold prior approvals.",
+"cls": "B_regulator",
+"affected": "PRJ-GE-0352; PRJ-GE-0353 (prior approvals)",
+"src": "Augusta Chronicle",
+"url": "https://www.augustachronicle.com/story/news/technology/2026/11/24/columbia-county-georgia-could-impose-yearlong-data-center-moratorium-development/92933338007/"
+},
+{
+"date": "2026-11-24",
+"st": "TX",
+"headline": "ERCOT Batch Zero: about 200 projects / 66.4 GW provisionally retained, more than 350 projects / 300+ GW exclu\u2026",
+"why": "The December reports decide which large loads keep their place; exclusion is a delay risk, not a ban.",
+"cls": "E_infrastructure",
+"affected": "ERCOT-connected Texas pipeline",
+"src": "Latitude Media; Gibson Dunn",
+"url": "https://www.latitudemedia.com/news/texas-data-centers-are-staring-down-a-december-limbo/"
+},
+{
+"date": "2026-11-23",
+"st": "VA",
+"headline": "Botetourt circuit court rules the Board violated FOIA in approving the Google/Helio performance agreement: re\u2026",
+"why": "First court-ordered construction stop in the tracked states. Curable by a properly noticed hearing and a new vote, so this is a delay event rather than a cancellation; 3\u2026",
+"cls": "D_community; B_regulator",
+"affected": "PRJ-VI-0090",
+"src": "Cardinal News; Virginia Lawyers Weekly; WDBJ7; WSLS",
+"url": "https://cardinalnews.org/2026/11/23/judge-halts-google-data-center-construction-in-botetourt-county-orders-public-hearing/"
+},
+{
+"date": "2026-11-23",
+"st": "GA",
+"headline": "Coweta probate judge validates home-rule petition (11,065 signatures) and orders a Jan 12, 2027 special elect\u2026",
+"why": "A $17 bn, ~900 MW campus now faces a project-specific referendum in six weeks. A ballot question ordered is not a ban; vested-rights litigation would follow a yes vote.",
+"cls": "A_voter",
+"affected": "PRJ-GE-0186; PRJ-GE-0188; PRJ-GE-0189",
+"src": "Newnan Times-Herald; CBS Atlanta; WSB-TV",
+"url": "https://www.times-herald.com/news/judge-sets-jan-12-vote-on-project-sail-rezoning-data-center-ban/article_35f0d355-1098-4be5-abd0-e45cba985afa.html"
+},
+{
+"date": "2026-11-23",
+"st": "GA",
+"headline": "Augusta Planning Commission recommends denial 6-4 of rezoning Z-26-18 for the seven-building Nixon Technology\u2026",
+"why": "Advisory only, but the Dec 1 agenda item is framed as concurrence with denial for a ~600 MW proposal.",
+"cls": "B_regulator; D_community",
+"affected": "PRJ-GE-0182",
+"src": "WRDW; Augusta Commission agenda",
+"url": "https://www.wrdw.com/2026/11/23/planning-commission-hear-data-center-proposal-south-augusta-today/"
+},
+{
+"date": "2026-11-23",
+"st": "OH",
+"headline": "Licking County Planning Commission unanimously approves the preliminary plan for Meta's \"Project Mink\" (about\u2026",
+"why": "Counterevidence: an Ohio county body approved a hyperscaler plan three weeks after 21 local restriction measures passed. Preliminary plan only; IT MW undisclosed; invest\u2026",
+"cls": "B_regulator",
+"affected": "PRJ-OH-0864 (new)",
+"src": "The Reporting Project",
+"url": "https://www.thereportingproject.org/licking-county-planning-commission-approves-site-plan-for-meta-data-center-in-jersey-township/"
+},
+{
+"date": "2026-11-23",
+"st": "OH",
+"headline": "Lame duck: no floor vote on Sub. HB 646; SB 374 (end new sales-tax exemption awards from Oct 2027) gets a fir\u2026",
+"why": "State-level restriction probability in 2026 remains low; the session ends Dec 31.",
+"cls": "B_regulator; C_campaign",
+"affected": "Ohio pipeline (cost exposure only)",
+"src": "Statehouse News Bureau via Ideastream; Ohio Capital Journal",
+"url": "https://www.ideastream.org/2026-11-23/data-center-action-one-question-facing-ohio-lawmakers-during-lame-duck"
+},
+{
+"date": "2026-11-20",
+"st": "TX",
+"headline": "HB 1273 (Castellano) and SB 296 (Gutierrez) pre-filed: two-year statewide freeze on data-center permits, ener\u2026",
+"why": "Filed bills only (ladder 3). The moratorium bills would reach projects without substantial construction by Sept 1, 2027; the Perry bill, which has Senate majority backin\u2026",
+"cls": "B_regulator; C_campaign",
+"affected": "Texas pipeline not in substantial construction by 2027-09-0\u2026",
+"src": "Texas Local Weekly; Community Impact; KCBD",
+"url": "https://txlocalweekly.com/texas/articles/freeze-vote-pay-up-texas-bill-would-make-data-centers-win-over-voters-and-cut-checks-to-every-county-resident-b3c141a4/"
+},
+{
+"date": "2026-11-19",
+"st": "VA",
+"headline": "Stafford Planning Commission recommends denial 4-3 on all 11 Kings Corridor applications (about 1,400 acres,\u2026",
+"why": "Advisory; the Board that approved Accokeek and Falmouth Tech in October decides.",
+"cls": "B_regulator; D_community",
+"affected": "PRJ-VI-0087",
+"src": "Fox 5 DC; Potomac Local",
+"url": "https://www.potomaclocal.com/2026/11/19/stafford-planning-commission-recommends-denial-of-11-data-center-applications/"
+},
+{
+"date": "2026-11-19",
+"st": "OH",
+"headline": "Ohio Power Siting Board approves the Fairfield Energy Center (1,350 MW gas + 1,040 MW storage; Vantage Miller\u2026",
+"why": "State approvals of dedicated behind-the-meter supply lower power risk for two campuses, one of them after Ashville voters repealed the village agreement on 3 Nov. Certif\u2026",
+"cls": "E_infrastructure; B_regulator",
+"affected": "PRJ-OH-0391; PRJ-OH-0125",
+"src": "OPSB; The Reporting Project; Ohio Capital Journal",
+"url": "https://content.govdelivery.com/accounts/OHPUC/bulletins/4336c25"
+},
+{
+"date": "2026-11-19",
+"st": "TX",
+"headline": "Gov.-elect Hinojosa on Fox News: \"we need a moratorium, a ban on new data center permits until we pass laws t\u2026",
+"why": "Restates the pledge with the same limit; no order text; inauguration Jan 19.",
+"cls": "C_campaign",
+"affected": "Texas projects without state permits",
+"src": "KCBD",
+"url": "https://www.kcbd.com/2026/11/20/hinojosa-calls-data-center-moratorium-perry-files-senate-bill/"
+},
+{
+"date": "2026-11-19",
+"st": "Multi",
+"headline": "Senate passes H.R. 2347 (permitting reform) 62-33 with data-center ratepayer-protection and data-collection s\u2026",
+"why": "Passed one chamber, not law. If enacted it adds cost-allocation and disclosure exposure for large loads rather than siting limits; a House amendment would send it back t\u2026",
+"cls": "B_regulator; E_infrastructure",
+"affected": "All four states (cost allocation; indirect for ERCOT)",
+"src": "Senate Daily Press; Congress.gov; Politico; Holland & Knight",
+"url": "https://www.dailypress.senate.gov/thursday-november-19-2026/"
+},
 {
 "date": "2026-11-18",
 "st": "OH",
@@ -11,6 +131,26 @@
 "affected": "Hubbard (Crane Project Milo); Trenton (PRJ-OH-0156)",
 "src": "Trumbull County BOE; Butler County BOE via Oxford Free Press",
 "url": "https://boe.co.trumbull.oh.gov/"
+},
+{
+"date": "2026-11-18",
+"st": "OH",
+"headline": "Pierce Township trustees vote 3-0 to have the zoning commission draft a prohibition on hyperscale data center\u2026",
+"why": "Pierce is direction to draft, not a ban; Crane's 300 MW proposal is already paused by a moratorium to May 31, 2027. Warren Township has no identified project.",
+"cls": "B_regulator; D_community",
+"affected": "PRJ-OH-0493",
+"src": "WCPO; WYSO; Tribune Chronicle",
+"url": "https://www.wcpo.com/news/local-news/pierce-township-trustees-decide-to-ask-the-zoning-commission-to-look-into-code-changes-that-would-prohibit-large-scale-data-centers"
+},
+{
+"date": "2026-11-18",
+"st": "OH",
+"headline": "Hubbard data-center ban is official: Trumbull County BOE reports 2,653 for, 810 against (76.61%); Butler Coun\u2026",
+"why": "County-official result replaces the unofficial tally; Trenton stays \"unofficial\" until the county canvass is read.",
+"cls": "A_voter",
+"affected": "PRJ-OH-0102; PRJ-OH-0156",
+"src": "Trumbull County Board of Elections",
+"url": "https://boe.co.trumbull.oh.gov/pdfs/Election%20Summary.pdf"
 },
 {
 "date": "2026-11-17",
@@ -103,6 +243,16 @@
 "url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters"
 },
 {
+"date": "2026-11-17",
+"st": "TX",
+"headline": "Georgetown P&Z unanimously recommends denial of the 68 MW Inner Loop Exchange data-center rezoning; council n\u2026",
+"why": "One negative recommendation and one approval in the same week: Texas local outcomes remain site-specific.",
+"cls": "B_regulator; D_community",
+"affected": "PRJ-TE-0861 (new); PRJ-TE-0569",
+"src": "CBS Austin; Community Impact; Red Oak Times",
+"url": "https://cbsaustin.com/news/local/georgetown-panel-recommends-denial-of-rezoning-for-northeast-data-center-after-outcry"
+},
+{
 "date": "2026-11-16",
 "st": "TX",
 "headline": "TCEQ ends the Sept 21 data-center permitting pause after a Nov 13 Governor's-office notice; issues SpaceX Sta\u2026",
@@ -151,156 +301,6 @@
 "affected": "PRJ-OH-0803; PRJ-OH-0862",
 "src": "WTAP",
 "url": "https://www.wtap.com/2026/11/13/waterford-data-centers-what-washington-county-commissioners-say-they-can-cant-control/"
-},
-{
-"date": "2026-11-13",
-"st": "TX",
-"headline": "Counter-check: AG Paxton water-reporting letters to 156 data centers resurfaced by aggregators date from Oct\u2026",
-"why": "Three widely recirculated items were date-checked and excluded from today's new developments.",
-"cls": "n/a (date check)",
-"affected": "None",
-"src": "Texas AG; Virginia Energy; WHRO",
-"url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sends-letters-data-center-developments-across-texas-ensure-reporting"
-},
-{
-"date": "2026-11-12",
-"st": "TX",
-"headline": "Fort Worth City page: moratorium adoption vote is Feb 23, 2027 (second reading), not Feb 16; 90-day pause sta\u2026",
-"why": "Schedule correction from the primary source; ladder unchanged (proposed). Second hearing and first reading remain Jan 12.",
-"cls": "B regulator-driven",
-"affected": "Fort Worth pipeline incl. PRJ-TE-0565",
-"src": "City of Fort Worth",
-"url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters"
-},
-{
-"date": "2026-11-12",
-"st": "OH",
-"headline": "Rossford Planning Commission approved a special use permit and preliminary site plan for a 16 MW, $150 mn QLE\u2026",
-"why": "Small non-hyperscale approval in the Toledo area (new PRJ-OH-0861); shows permitting continuing for sub-25 MW projects after the Nov 3 votes.",
-"cls": "B regulator-driven",
-"affected": "PRJ-OH-0861",
-"src": "WTVG 13abc",
-"url": "https://www.13abc.com/2026/11/12/rossford-planning-commission-approves-special-use-permit-preliminary-site-plan-data-center/"
-},
-{
-"date": "2026-11-12",
-"st": "OH",
-"headline": "Prologis sues Trenton in federal court to block the voter-approved 25 MW cap (Issue 17) from reaching its 250\u2026",
-"why": "First developer suit against an Ohio voter-adopted data-center restriction; tests vested rights for a permitted project with $42.3 mn spent. Outcome will set the templat\u2026",
-"cls": "A voter-driven (litigation)",
-"affected": "PRJ-OH-0156; EV-OH-0243; EV-OH-0270",
-"src": "Journal-News",
-"url": "https://www.journal-news.com/local/prologis-files-federal-lawsuit-challenging-data-center-ban-against-city-of-trenton/article_0a089bbd-98f7-5ff8-a45f-bd3ae6b5f6d1.html"
-},
-{
-"date": "2026-11-12",
-"st": "TX",
-"headline": "Westlake Town Council unanimously approves development agreement for the 1.1 mn sq ft PowerHouse Circle T cam\u2026",
-"why": "Local blockage removed for a ~300 MW DFW campus; shows litigation settling into developer-funded operating conditions rather than denial.",
-"cls": "B regulator-driven (approval)",
-"affected": "PRJ-TE-0596; EV-TE-0388",
-"src": "CBS Texas",
-"url": "https://www.cbsnews.com/texas/news/westlake-data-center-approved-keller-settlement-noise-restrictions-november-2026/"
-},
-{
-"date": "2026-11-12",
-"st": "VA",
-"headline": "Loudoun releases details of the unanimous Nov 10 Board vote implementing Project Potomac Promise: no data cen\u2026",
-"why": "Confirms the 217 MW Amazon Bridgefield proposal is dead; rezoning to a district barring data centers even by special exception still to come.",
-"cls": "B regulator-driven",
-"affected": "PRJ-VI-0002; EV-VI-0451",
-"src": "Loudoun County",
-"url": "https://www.loudoun.gov/m/newsflash/home/detail/10944"
-},
-{
-"date": "2026-11-12",
-"st": "TX",
-"headline": "Hueco Ranch (ServerDome) is not under construction; founders say a 2027 start, $13.5-15 bn, ~1 GW on-site gas\u2026",
-"why": "Master record corrected (was under_construction); removes 200-350 MW from the Texas under-construction bucket.",
-"cls": "D community / data correction",
-"affected": "PRJ-TE-0238",
-"src": "El Paso Times via Galveston Daily News",
-"url": "https://www.galvnews.com/news_reuters/texas/whos-behind-13-billion-data-center-plan-east-of-el-paso/article_38fa8227-2b49-553a-a35d-cbc2be0aee96.html"
-},
-{
-"date": "2026-11-12",
-"st": "TX",
-"headline": "SpaceX announces $24 bn Starbase supercomputing project with its own gas generation; Starbase hearing on ince\u2026",
-"why": "Company announcement only; stage unchanged. Self-generation sidesteps the ERCOT review and the Brownsville moratorium does not reach the site.",
-"cls": "E infrastructure",
-"affected": "PRJ-TE-0860",
-"src": "S&P Global",
-"url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/111226-spacex-plans-24b-data-center-with-gas-generation-ahead-of-proposed-moratorium"
-},
-{
-"date": "2026-11-12",
-"st": "GA",
-"headline": "Marietta council held hearing and vote on stopgap ordinance CA2026-06 (data centers as special land use in He\u2026",
-"why": "Would convert a pause into a discretionary permit regime; verify minutes before treating the moratorium as lifted.",
-"cls": "B regulator-driven",
-"affected": "EV-GE-0130; PRJ-GE-0344; PRJ-GE-0343",
-"src": "Marietta Daily Journal",
-"url": "https://www.mdjonline.com/news/local/marietta-proposal-would-limit-data-centers-to-heavy-industrial-areas/article_49472f13-4efb-4883-a706-2fddb4a02ed3.html"
-},
-{
-"date": "2026-11-12",
-"st": "Multi",
-"headline": "Senate: cloture vote on the Capito substitute to H.R. 2347 (permitting bill) set for Monday Nov 16 at 5:30 p.\u2026",
-"why": "Federal permitting reform would ease transmission and generation siting; nothing enacted yet.",
-"cls": "B regulator-driven",
-"affected": "All four states (federal)",
-"src": "U.S. Senate Daily Press",
-"url": "https://www.dailypress.senate.gov/thursday-november-12-2026/"
-},
-{
-"date": "2026-11-12",
-"st": "GA",
-"headline": "Marietta council unanimously adopts a new data-center moratorium for calendar 2027 (follows the current one e\u2026",
-"why": "Marietta decisions on data centers now deferred to 2028; the stopgap that would have ended the pause early was shelved.",
-"cls": "B_regulator",
-"affected": "PRJ-GE Marietta proposals (none permitted)",
-"src": "MDJ; WSB Radio; WSB-TV",
-"url": "https://www.mdjonline.com/news/local/marietta-delays-data-center-decisions-until-2028/article_1630a43e-27c9-483c-91d5-49dd8307443b.html"
-},
-{
-"date": "2026-11-11",
-"st": "TX",
-"headline": "ERCOT CEO Pablo Vegas said he will ask the Legislature for authority to require data-center curtailment at EE\u2026",
-"why": "Request to lawmakers, not a rule or bill. Would raise the interruptibility data centers must plan for and the value of on-site backup; does not affect siting. Statewide;\u2026",
-"cls": "E infrastructure",
-"affected": "All ERCOT large loads (statewide)",
-"src": "Bloomberg (syndicated accounts)",
-"url": "https://www.bloomberg.com/news/articles/2026-11-11/texas-grid-boss-wants-data-centers-to-cut-power-before-blackouts"
-},
-{
-"date": "2026-11-11",
-"st": "VA",
-"headline": "More than a dozen environmental groups launched a \"Pause to Protect\" platform in Hanover calling for a statew\u2026",
-"why": "Advocacy demand, not a government proposal; splits from the governor's agenda, which has no moratorium. Data Center Coalition opposed. DEQ water-scarcity-area report due\u2026",
-"cls": "D community",
-"affected": "Statewide (no project)",
-"src": "Virginia Mercury; CBF",
-"url": "https://virginiamercury.com/2026/11/12/environmental-groups-rally-for-statewide-data-center-moratorium-in-hanover-county/"
-},
-{
-"date": "2026-11-11",
-"st": "Multi",
-"headline": "Senate: Thune filed cloture on the Capito substitute and on H.R. 2347 (permitting bill) on Nov 11; no final v\u2026",
-"why": "Cloture votes expected late this week or next; House concurrence still required. Nothing enacted.",
-"cls": "B regulator-driven",
-"affected": "All four states (federal)",
-"src": "U.S. Senate Daily Press",
-"url": "https://www.dailypress.senate.gov/wednesday-november-11-2026/"
-},
-{
-"date": "2026-11-10",
-"st": "Multi",
-"headline": "U.S. Senate agreed 62-21 to the motion to proceed to BAAJA (H.R. 2347 vehicle) on 10 Nov after 73-25 cloture\u2026",
-"why": "Bill would require covered loads of 20 MW or more to pay full incremental grid costs and streamline NEPA/transmission permitting; weekend amendment narrows the behind-th\u2026",
-"cls": "B regulator-driven",
-"affected": "All large-load projects nationally",
-"src": "U.S. Senate roll call 258; Senate Daily Press; McGuireWoods; Center Square",
-"url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00258.htm"
 }
 ]
 }
