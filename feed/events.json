@@ -1,7 +1,194 @@
 {
-"updated": "2026-11-27T12:31:05.618807+00:00",
-"run_date": "2026-11-27",
+"updated": "2026-11-28T12:22:11.311286+00:00",
+"run_date": "2026-11-28",
 "rows": [
+{
+"id": "EV-VI-0488",
+"st": "Virginia",
+"juris": "Smyth County (Circuit Court)",
+"cls": "D. Community opposition",
+"status": "3 Introduced as legislation or ordinance",
+"summary": "Resident Charles Wassum filed suit in October 2026 asking the Smyth County Circuit Court to void the Board of Supervisors' early-September 2026 vote\u2026",
+"p_binding": "25",
+"next_date": "Not scheduled",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-VI-0487",
+"st": "Virginia",
+"juris": "Prince William County",
+"cls": "B. Regulator-driven",
+"status": "2 Proposed by an official or legislator",
+"summary": "On 2026-11-17 the Board of County Supervisors, after a discussion of nearly three hours, directed staff to revise the county noise ordinance so that\u2026",
+"p_binding": "60",
+"next_date": "2027-01-19",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-VI-0486",
+"st": "Virginia",
+"juris": "Prince William County",
+"cls": "B. Regulator-driven",
+"status": "3 Introduced as legislation or ordinance",
+"summary": "On 2026-11-19 Boston-based TA Realty filed an application, visible in the county ePortal, to rezone 53.5 acres west of the City of Manassas (9230, 92\u2026",
+"p_binding": "40",
+"next_date": "Not scheduled",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-VI-0460",
+"st": "Virginia",
+"juris": "Prince William County",
+"cls": "B. Regulator-driven",
+"status": "5 Adopted by the relevant government",
+"summary": "The Board of County Supervisors adopted a countywide zoning text amendment that ends by-right data-center development going forward. Future projects\u2026",
+"p_binding": "95",
+"next_date": "2026-12-21 (approx.; computed\u2026",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-VI-0408",
+"st": "Virginia",
+"juris": "Botetourt County Circuit Court",
+"cls": "D. Community opposition",
+"status": "Court ruling",
+"summary": "RULING 2026-11-23: Substitute Judge Michael Doucette held that the Botetourt County Board of Supervisors violated the Virginia Freedom of Information\u2026",
+"p_binding": "90",
+"next_date": "Not scheduled (new public hea\u2026",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-TE-0397",
+"st": "Texas",
+"juris": "Public Utility Commission of Texas (Pro\u2026",
+"cls": "E. Infrastructure constraint",
+"status": "3 Introduced as legislation or ordinance",
+"summary": "On 2026-11-05 PUCT Staff requested comments in Project No. 59999 on a proposed standard large-load interconnection agreement that would be the form c\u2026",
+"p_binding": "80",
+"next_date": "2026-12-14",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-TE-0396",
+"st": "Texas",
+"juris": "City of San Marcos (Hays County); Count\u2026",
+"cls": "E. Infrastructure constraint",
+"status": "5 Adopted by the relevant government",
+"summary": "On 2026-11-17 the San Marcos City Council voted 6-0 to deny County Line Special Utility District both an extension of its temporary assignment of Edw\u2026",
+"p_binding": "100",
+"next_date": "2026-12-31",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-TE-0395",
+"st": "Texas",
+"juris": "City of Lavon (Collin County)",
+"cls": "B. Regulator-driven",
+"status": "6 Effective and enforceable",
+"summary": "Lavon City Council passed Ordinance 2026-11-03 on second reading on 2026-11-17 (first reading 2026-10-20). It bars city staff from accepting applicat\u2026",
+"p_binding": "100",
+"next_date": "2027-02-15 (approx. expiry)",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-TE-0394",
+"st": "Texas",
+"juris": "City of Denton (Denton County)",
+"cls": "B. Regulator-driven",
+"status": "3 Introduced as legislation or ordinance",
+"summary": "Denton City Council is scheduled to take the second reading and adoption vote on 2026-12-01 on a 90-day moratorium on new commercial data-center deve\u2026",
+"p_binding": "70",
+"next_date": "2026-12-01",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-TE-0379",
+"st": "Texas",
+"juris": "United States Senate",
+"cls": "B. Regulator-driven",
+"status": "4 Approved by committee or planning commission",
+"summary": "The Senate passed H.R. 2347 as amended (Bipartisan American Affordability and Jobs Act of 2026; Capito substitute S.Amdt. 6883) on 2026-11-19 by 62-3\u2026",
+"p_binding": "55",
+"next_date": "2026-11-30 (House Rules Commi\u2026",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-TE-0276",
+"st": "Texas",
+"juris": "Texas Commission on Environmental Quali\u2026",
+"cls": "B. Regulator-driven",
+"status": "7 Blocked, withdrawn, expired, or overturned",
+"summary": "Gov. Greg Abbott directed TCEQ to pause permits related to data-center projects while officials gathered and checked information about proposed water\u2026",
+"p_binding": "0",
+"next_date": "2026-12-10 (ERCOT Batch Zero\u2026",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-OH-0286",
+"st": "Ohio",
+"juris": "Village of McDonald (Trumbull County)",
+"cls": "B. Regulator-driven",
+"status": "6 Effective and enforceable",
+"summary": "McDonald Village Council passed Ordinance 3340-26 as an emergency measure on 2026-09-16 (5-0), the day after Oppidan Connect presented a data-center\u2026",
+"p_binding": "100",
+"next_date": "Not scheduled (council respon\u2026",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-OH-0285",
+"st": "Ohio",
+"juris": "Champion Township (Trumbull County)",
+"cls": "B. Regulator-driven",
+"status": "5 Adopted by the relevant government",
+"summary": "Champion Township trustees placed a three-month moratorium on issuing permits for a data center, reported 2026-11-20. Trustee Chairman Doug Emerine s\u2026",
+"p_binding": "95",
+"next_date": "2027-02 (approx. expiry)",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-GE-0176",
+"st": "Georgia",
+"juris": "Paulding County",
+"cls": "B. Regulator-driven",
+"status": "4 Approved by committee or planning commission",
+"summary": "At a joint Planning Commission / Board of Commissioners public hearing on 2026-11-17, Paulding County voted 5-2 to advance a text amendment that woul\u2026",
+"p_binding": "75",
+"next_date": "2026-12-08",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-GE-0173",
+"st": "Georgia",
+"juris": "City of Kennesaw (Cobb County)",
+"cls": "B. Regulator-driven",
+"status": "6 Effective and enforceable",
+"summary": "Kennesaw City Council unanimously approved a six-month moratorium on data centers at its meeting in the week of 2026-10-05 (reported 2026-10-06) whil\u2026",
+"p_binding": "90",
+"next_date": "2027-04-05 (approx. expiry)",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-GE-0099",
+"st": "Georgia",
+"juris": "Forest Park",
+"cls": "B. Regulator-driven",
+"status": "5 Adopted by the relevant government",
+"summary": "A resolution established a moratorium on data-center applications and associated development permits for 90 days. The council adopted it 3-0 at a spe\u2026",
+"p_binding": "85",
+"next_date": "2026-11-29 (reported estimate\u2026",
+"updated": "2026-11-28"
+},
+{
+"id": "EV-GE-0044",
+"st": "Georgia",
+"juris": "Bulloch County",
+"cls": "B. Regulator-driven",
+"status": "6 Effective and enforceable",
+"summary": "Bulloch County first imposed a 90-day data-center moratorium on 2026-02-17 and on 2026-05-05 extended it to 2026-12-31 for the unincorporated county.\u2026",
+"p_binding": "100",
+"next_date": "2026-12-01",
+"updated": "2026-11-28"
+},
 {
 "id": "EV-VI-0485",
 "st": "Virginia",
@@ -55,17 +242,6 @@
 "summary": "On 2026-11-17 the Board of Supervisors adopted (7-1-1) a resolution formalising the pause first imposed 2026-09-15: the Board will not act on legisla\u2026",
 "p_binding": "95",
 "next_date": "Phase 2 adoption (summer 2027\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-VI-0408",
-"st": "Virginia",
-"juris": "Botetourt County Circuit Court",
-"cls": "D. Community opposition",
-"status": "Court ruling",
-"summary": "RULING 2026-11-23: Substitute Judge Michael Doucette held that the Botetourt County Board of Supervisors violated the Virginia Freedom of Information\u2026",
-"p_binding": "90",
-"next_date": "Not scheduled (new public hea\u2026",
 "updated": "2026-11-27"
 },
 {
@@ -154,182 +330,6 @@
 "summary": "ERCOT told the Express-News it is issuing a second round of requests for information to about 80% of the 257 developers that answered the September R\u2026",
 "p_binding": "100",
 "next_date": "2026-12-10; 2026-12-17",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-TE-0379",
-"st": "Texas",
-"juris": "United States Senate",
-"cls": "B. Regulator-driven",
-"status": "4 Approved by committee or planning commission",
-"summary": "The Senate passed H.R. 2347 as amended (Bipartisan American Affordability and Jobs Act of 2026; Capito substitute S.Amdt. 6883) on 2026-11-19 by 62-3\u2026",
-"p_binding": "55",
-"next_date": "Week of 2026-11-30 (House vot\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-TE-0311",
-"st": "Texas",
-"juris": "Ellis County court",
-"cls": "D. Community opposition",
-"status": "3 Introduced as legislation or ordinance",
-"summary": "Two nearby property owners sued the City of Red Oak, its mayor, and five council members, challenging the ordinance rezoning an 830-acre property for\u2026",
-"p_binding": "20",
-"next_date": "No court date stated",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-TE-0273",
-"st": "Texas",
-"juris": "Texas",
-"cls": "C. Political campaign",
-"status": "2 Proposed by an official or legislator",
-"summary": "Governor-elect Gina Hinojosa campaigned on a moratorium or halt on new data-center construction and approvals until the Legislature adopts stronger r\u2026",
-"p_binding": "20",
-"next_date": "2027-01-19 (inauguration; pro\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0284",
-"st": "Ohio",
-"juris": "Ohio Senate (136th General Assembly)",
-"cls": "B. Regulator-driven",
-"status": "3 Introduced as legislation or ordinance",
-"summary": "SB 374 received its first committee hearing on 2026-11-17. It would eliminate new awards of the sales and use tax exemption for data centers beginnin\u2026",
-"p_binding": "15",
-"next_date": "2026-12-31",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0283",
-"st": "Ohio",
-"juris": "Warren Township (Trumbull County)",
-"cls": "B. Regulator-driven",
-"status": "5 Adopted by the relevant government",
-"summary": "On 2026-11-24 the Warren Township trustees voted 3-0 for a six-month moratorium on zoning applications relating to data centers, to give the zoning b\u2026",
-"p_binding": "95",
-"next_date": "2027-05-24 (approx. expiry)",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0282",
-"st": "Ohio",
-"juris": "Pierce Township (Clermont County)",
-"cls": "B. Regulator-driven",
-"status": "2 Proposed by an official or legislator",
-"summary": "On 2026-11-18 the Pierce Township trustees voted 3-0 on two motions by Trustee Allen Freeman sending the matter back to the zoning commission with di\u2026",
-"p_binding": "70",
-"next_date": "2026-12-01; 2026-12-09",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0281",
-"st": "Ohio",
-"juris": "Licking County Planning Commission (Jer\u2026",
-"cls": "B. Regulator-driven",
-"status": "4 Approved by committee or planning commission",
-"summary": "On 2026-11-23 the Licking County Planning Commission unanimously approved the preliminary plan for a Meta data center of about 620,000 sq ft on 199.8\u2026",
-"p_binding": "85",
-"next_date": "Not scheduled",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0280",
-"st": "Ohio",
-"juris": "Ohio Power Siting Board",
-"cls": "E. Infrastructure constraint",
-"status": "5 Adopted by the relevant government",
-"summary": "On 2026-11-19 the Ohio Power Siting Board approved the 800 MW behind-the-meter Ashville Energy Center serving the EdgeConneX campus, after Ashville v\u2026",
-"p_binding": "80",
-"next_date": "2026-12-19 (approx. rehearing\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0279",
-"st": "Ohio",
-"juris": "Ohio Power Siting Board",
-"cls": "E. Infrastructure constraint",
-"status": "5 Adopted by the relevant government",
-"summary": "On 2026-11-19 the Ohio Power Siting Board approved the Fairfield Energy Center, a behind-the-meter plant developed by Advanced Power Services to serv\u2026",
-"p_binding": "85",
-"next_date": "2026-12-19 (approx. rehearing\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0273",
-"st": "Ohio",
-"juris": "Ohio EPA (Division of Air Pollution Con\u2026",
-"cls": "E. Infrastructure constraint",
-"status": "3 Introduced as legislation or ordinance",
-"summary": "Ohio EPA held a public hearing on 2026-11-10 (Buckeye Lake) on the draft air permit for the 1,300 MW Fairfield Energy Center that would supply Vantag\u2026",
-"p_binding": "75",
-"next_date": "Ohio EPA final action (not sc\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0270",
-"st": "Ohio",
-"juris": "U.S. District Court for the Southern Di\u2026",
-"cls": "A. Voter-driven",
-"status": "3 Introduced as legislation or ordinance",
-"summary": "On 2026-11-12 Prologis sued the City of Trenton in federal court in Cincinnati, arguing the Nov 3 charter amendment cannot lawfully be applied retroa\u2026",
-"p_binding": "35",
-"next_date": "No hearing date reported",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0265",
-"st": "Ohio",
-"juris": "Ohio General Assembly (136th), lame-duc\u2026",
-"cls": "C. Political campaign",
-"status": "2 Proposed by an official or legislator",
-"summary": "Sen. Bill Reineke (R-Tiffin), reported as likely next Senate president, would not promise data-center regulation passes in lame duck (\"I don't know w\u2026",
-"p_binding": "25",
-"next_date": "2026-12-31",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0243",
-"st": "Ohio",
-"juris": "Trenton",
-"cls": "A. Voter-driven",
-"status": "Election result (unofficial, not certified)",
-"summary": "Voters approved Issue 17, a data-center restriction. Reports differ on its scope: some describe a ban on data centers above 25 MW within city limits,\u2026",
-"p_binding": "75",
-"next_date": "Official Butler County canvas\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0224",
-"st": "Ohio",
-"juris": "PORTS-Pike, Pike County",
-"cls": "E. Infrastructure constraint",
-"status": "5 Adopted by the relevant government",
-"summary": "OpenAI reportedly joined the PORTS-Pike project and signed a 20-year lease. The development is described as phased, with an initial 800 MW expected i\u2026",
-"p_binding": "70",
-"next_date": "2026-11-30 (USACE provisional\u2026",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0205",
-"st": "Ohio",
-"juris": "Hubbard",
-"cls": "A. Voter-driven",
-"status": "Election result (certified by county board)",
-"summary": "Hubbard voters approved the proposed ordinance banning data-center development in the city. The Trumbull County Board of Elections official summary (\u2026",
-"p_binding": "90",
-"next_date": "",
-"updated": "2026-11-27"
-},
-{
-"id": "EV-OH-0188",
-"st": "Ohio",
-"juris": "Ashville, Pickaway County",
-"cls": "A. Voter-driven",
-"status": "Election result (unofficial, not certified)",
-"summary": "Ashville voters appear to have repealed Resolution 06-2026, reversing the village\u2019s agreement with EdgeConneX and ending the project\u2019s exemption from\u2026",
-"p_binding": "75",
-"next_date": "Certification date not stated.",
 "updated": "2026-11-27"
 }
 ]

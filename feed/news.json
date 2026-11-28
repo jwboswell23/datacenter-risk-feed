@@ -1,7 +1,57 @@
 {
-"updated": "2026-11-27T12:31:05.618807+00:00",
-"run_date": "2026-11-27",
+"updated": "2026-11-28T12:22:11.311286+00:00",
+"run_date": "2026-11-28",
 "rows": [
+{
+"date": "2026-11-27",
+"st": "TX",
+"headline": "Denton City Council takes its final vote on Dec 1 on a 90-day moratorium on new data centers; three-fourths o\u2026",
+"why": "Pending, not adopted. Covers the city, its water and sewer service areas and the Denton Municipal Electric territory; filed applications keep vested rights, so the opera\u2026",
+"cls": "B_regulator; E_infrastructure",
+"affected": "New Denton applications; PRJ-TE-0561; PRJ-TE-0562 (grandfat\u2026",
+"src": "Denton.city; Denton Record-Chronicle; Texas Data Center Watch",
+"url": "https://denton.city/article/council-takes-its-final-vote-tuesday-on-a-90-day-stop-to-new-data-centers-citing-water-sewer-and-power-limits"
+},
+{
+"date": "2026-11-27",
+"st": "OH",
+"headline": "McDonald: business and resident coalition asks village council to lift the one-year data-center moratorium fo\u2026",
+"why": "Counterevidence of organised local support, but a request only: council has not acted, the moratorium (Ordinance 3340-26) runs to about Sept 16, 2027, and a citizen peti\u2026",
+"cls": "D_community; A_voter; B_regulator",
+"affected": "PRJ-OH-0494",
+"src": "Tribune Chronicle; WKBN",
+"url": "https://www.tribtoday.com/news/local-news/2026/11/coalition-urges-mcdonald-to-lift-data-center-moratorium/"
+},
+{
+"date": "2026-11-27",
+"st": "GA",
+"headline": "Bulloch County commissioners to vote Dec 1 on renewing the data-center moratorium to July 1, 2027",
+"why": "Scheduled, not adopted; the current pause runs to Dec 31. The Statesboro city proposal is outside the county moratorium.",
+"cls": "B_regulator",
+"affected": "Unincorporated Bulloch County",
+"src": "Statesboro Herald",
+"url": "https://www.statesboroherald.com/local/bulloch-commissioners-poised-to-extend-data-center-moratorium-another-6-months/"
+},
+{
+"date": "2026-11-26",
+"st": "GA",
+"headline": "Skanska books a $275 million award to build a 48 MW data center in Georgia for an existing client; location n\u2026",
+"why": "Evidence that contracted Georgia construction is continuing (work began November 2026, completion October 2028). Not matched to a campus because the site is undisclosed.",
+"cls": "E_infrastructure",
+"affected": "Unmatched (location undisclosed)",
+"src": "Skanska (PR Newswire)",
+"url": "https://prnewswire.com/news-releases/skanska-signs-an-additional-award-to-build-data-center-in-georgia-usa-worth-usd-275m-about-sek-2-8-billion-302951071.html"
+},
+{
+"date": "2026-11-25",
+"st": "TX",
+"headline": "Houston Chronicle: construction progressed at six or more of 14 data-center sites during the TCEQ permit paus\u2026",
+"why": "The state pause had limited effect on projects already building, which bears on how much a renewed executive pause in 2027 could delay. A complaint investigation is not\u2026",
+"cls": "B_regulator",
+"affected": "PRJ-TE-0838; PRJ-TE-0813; PRJ-TE-0274",
+"src": "Houston Chronicle",
+"url": "https://www.houstonchronicle.com/business/energy/article/texas-data-center-permit-abbott-pause-construction-22538385.php"
+},
 {
 "date": "2026-11-24",
 "st": "GA",
@@ -73,6 +123,16 @@
 "url": "https://www.ideastream.org/2026-11-23/data-center-action-one-question-facing-ohio-lawmakers-during-lame-duck"
 },
 {
+"date": "2026-11-23",
+"st": "Multi",
+"headline": "House Rules Committee to meet Nov 30 on the Senate amendment to H.R. 2347; floor vote expected that week",
+"why": "Scheduling step only; the bill has passed one chamber and is not law.",
+"cls": "B_regulator; E_infrastructure",
+"affected": "All four states (cost allocation and disclosure, if enacted)",
+"src": "House Committee on Rules",
+"url": "https://rules.house.gov/media/announcement/meeting-announcement-november-30-2026"
+},
+{
 "date": "2026-11-20",
 "st": "TX",
 "headline": "HB 1273 (Castellano) and SB 296 (Gutierrez) pre-filed: two-year statewide freeze on data-center permits, ener\u2026",
@@ -81,6 +141,16 @@
 "affected": "Texas pipeline not in substantial construction by 2027-09-0\u2026",
 "src": "Texas Local Weekly; Community Impact; KCBD",
 "url": "https://txlocalweekly.com/texas/articles/freeze-vote-pay-up-texas-bill-would-make-data-centers-win-over-voters-and-cut-checks-to-every-county-resident-b3c141a4/"
+},
+{
+"date": "2026-11-20",
+"st": "OH",
+"headline": "Champion Township (Trumbull County) places a three-month moratorium on data-center permits; no proposal pendi\u2026",
+"why": "Coordinated with Warren Township over the former Copperweld site; preparatory zoning pause.",
+"cls": "B_regulator",
+"affected": "None",
+"src": "Tribune Chronicle; WFMJ",
+"url": "https://www.tribtoday.com/news/local-news/2026/11/champion-places-three-month-moratorium-on-data-centers/"
 },
 {
 "date": "2026-11-19",
@@ -121,6 +191,26 @@
 "affected": "All four states (cost allocation; indirect for ERCOT)",
 "src": "Senate Daily Press; Congress.gov; Politico; Holland & Knight",
 "url": "https://www.dailypress.senate.gov/thursday-november-19-2026/"
+},
+{
+"date": "2026-11-19",
+"st": "TX",
+"headline": "TCEQ issues air permit expanding VoltaGrid's ABI-1 gas plant from 709 MW to 2,582 MW to supply the Vantage Fr\u2026",
+"why": "Counterevidence: dedicated generation for a 1.4 GW, $25 bn campus cleared days after the permit pause ended. A Title V application and build-out remain; installed capaci\u2026",
+"cls": "E_infrastructure",
+"affected": "PRJ-TE-0229",
+"src": "ENR via AI 4 Civil Engineering; The Load Zone",
+"url": "https://www.civilengineering.ai/texas-authorizes-10-block-2-58-gw-power-plant-for-ai-campus/"
+},
+{
+"date": "2026-11-19",
+"st": "VA",
+"headline": "TA Realty files to rezone 53.5 acres west of Manassas for three data centers (\"Manassas Tech Park II\") inside\u2026",
+"why": "First identified filing in the 90-day window after the county ended by-right development; a discretionary rezoning with no hearing date. The 300 MW in the filing is a su\u2026",
+"cls": "B_regulator",
+"affected": "PRJ-VI-0865 (new)",
+"src": "InsideNoVa; Potomac Local",
+"url": "https://www.insidenova.com/news/three-new-data-centers-dubbed-manassas-tech-park-ii-pitched-for-western-prince-william-near-manassas-4cc64b85/"
 },
 {
 "date": "2026-11-18",
@@ -211,96 +301,6 @@
 "affected": "Future Columbus proposals",
 "src": "NBC4",
 "url": "https://www.nbc4i.com/news/local-news/columbus/proposed-columbus-charter-amendment-would-restrict-large-data-centers/"
-},
-{
-"date": "2026-11-17",
-"st": "OH",
-"headline": "Howland Twp extends its data-center moratorium 180 days from Nov 13; Licking Twp adopted a 12-month moratoriu\u2026",
-"why": "Township pauses keep spreading in Trumbull and Licking counties; the AEP filing adds cost allocation rather than siting risk; the draft bill is unintroduced.",
-"cls": "B_regulator; E_infrastructure",
-"affected": "Ohio pipeline (indirect)",
-"src": "Tribune Chronicle; Licking Twp; AEP Ohio; WCPO via Yahoo",
-"url": "https://www.aepohio.com/company/news/view?releaseID=12395"
-},
-{
-"date": "2026-11-17",
-"st": "TX",
-"headline": "Giga Energy signs two 10-year, ~$1 bn leases (Project Clay, Project Marl; 60 MW each, Hunt County) with an un\u2026",
-"why": "Capital continues to commit to grid-connected Texas sites below and above ERCOT's 75 MW large-load threshold despite the political shift.",
-"cls": "E_infrastructure",
-"affected": "PRJ-TE-0813; PRJ-TE-0812",
-"src": "GlobeNewswire; Reuters; IDC Nova",
-"url": "https://www.globenewswire.com/news-release/2026/11/17/3405044/0/en/giga-energy-inks-10-year-1b-lease-on-project-clay-a-60mw-ai-data-center-in-hunt-county-tx.html"
-},
-{
-"date": "2026-11-17",
-"st": "TX",
-"headline": "Counter-check: Hinojosa clarifies her promised moratorium covers state permits not yet issued (\"I don't have\u2026",
-"why": "Three recirculated framings corrected before scoring.",
-"cls": "n/a (date/fact check)",
-"affected": "None",
-"src": "Detroit News; Fort Worth city page; Loudoun Now",
-"url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters"
-},
-{
-"date": "2026-11-17",
-"st": "TX",
-"headline": "Georgetown P&Z unanimously recommends denial of the 68 MW Inner Loop Exchange data-center rezoning; council n\u2026",
-"why": "One negative recommendation and one approval in the same week: Texas local outcomes remain site-specific.",
-"cls": "B_regulator; D_community",
-"affected": "PRJ-TE-0861 (new); PRJ-TE-0569",
-"src": "CBS Austin; Community Impact; Red Oak Times",
-"url": "https://cbsaustin.com/news/local/georgetown-panel-recommends-denial-of-rezoning-for-northeast-data-center-after-outcry"
-},
-{
-"date": "2026-11-16",
-"st": "TX",
-"headline": "TCEQ ends the Sept 21 data-center permitting pause after a Nov 13 Governor's-office notice; issues SpaceX Sta\u2026",
-"why": "Removes a statewide gating item two months before Gov.-elect Hinojosa takes office promising a new permit moratorium that she says would not reach projects already permi\u2026",
-"cls": "B_regulator; E_infrastructure",
-"affected": "PRJ-TE-0860; all Texas projects awaiting TCEQ permits",
-"src": "Texas Tribune; Politico; TCEQ record",
-"url": "https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/"
-},
-{
-"date": "2026-11-16",
-"st": "Multi",
-"headline": "Senate invokes cloture 70-27 on the Capito substitute to H.R. 2347 (permitting reform) reported to include a\u2026",
-"why": "Federal cost-allocation language would reinforce state large-load tariffs; cloture is not passage and the House must still act.",
-"cls": "B_regulator; E_infrastructure",
-"affected": "All four states (indirect)",
-"src": "Senate roll call; The Hill; Spectrum News 1",
-"url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00264.htm"
-},
-{
-"date": "2026-11-16",
-"st": "VA",
-"headline": "Botetourt FOIA suit: judge takes Google/Helio performance-agreement case under advisement after ~6-hour heari\u2026",
-"why": "A finding could void the 2025 agreement or pause permits for the under-construction 300 MW campus; no ruling yet.",
-"cls": "D_community; B_regulator",
-"affected": "PRJ-VI-0090",
-"src": "WDBJ7; Cardinal News; WSLS",
-"url": "https://cardinalnews.org/2026/11/17/judge-asks-for-final-legal-briefs-before-deciding-whether-botetourt-county-violated-open-meetings-law-in-greenlighting-data-center/"
-},
-{
-"date": "2026-11-16",
-"st": "GA",
-"headline": "Dade County IDA unanimously rescinds the Masterworks Atlanta letter of intent for ~200 industrial-park acres;\u2026",
-"why": "Earliest-stage Georgia proposal removed from the pipeline; county 90-day moratorium proposal still pending.",
-"cls": "D_community; B_regulator",
-"affected": "PRJ-GE-0859",
-"src": "Local 3 News; Times Free Press",
-"url": "https://www.timesfreepress.com/news/2026/nov/17/dade-county-backs-out-of-letting-data-center-company-study-industrial-park-site/"
-},
-{
-"date": "2026-11-13",
-"st": "OH",
-"headline": "Washington County commissioners say they cannot block two Waterford data-center proposals (Riverbend, Crystal\u2026",
-"why": "Adds a second Washington County project to the pipeline (ACS Digital & Energy Riverbend) and identifies the HashWorks successor as Continuum Partners.",
-"cls": "D community",
-"affected": "PRJ-OH-0803; PRJ-OH-0862",
-"src": "WTAP",
-"url": "https://www.wtap.com/2026/11/13/waterford-data-centers-what-washington-county-commissioners-say-they-can-cant-control/"
 }
 ]
 }
