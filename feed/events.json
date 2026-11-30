@@ -1,7 +1,29 @@
 {
-"updated": "2026-11-29T12:20:21.145267+00:00",
-"run_date": "2026-11-29",
+"updated": "2026-11-30T11:49:57.241766+00:00",
+"run_date": "2026-11-30",
 "rows": [
+{
+"id": "EV-OH-0224",
+"st": "Ohio",
+"juris": "PORTS-Pike, Pike County",
+"cls": "E. Infrastructure constraint",
+"status": "5 Adopted by the relevant government",
+"summary": "OpenAI reportedly joined the PORTS-Pike project and signed a 20-year lease. The development is described as phased, with an initial 800 MW expected i\u2026",
+"p_binding": "70",
+"next_date": "2026-11-30 (USACE provisional\u2026",
+"updated": "2026-11-30"
+},
+{
+"id": "EV-GE-0180",
+"st": "Georgia",
+"juris": "Augusta-Richmond County (Augusta Planni\u2026",
+"cls": "B. Regulator-driven",
+"status": "4 Approved by committee or planning commission",
+"summary": "On 2026-11-23 the Augusta Planning Commission voted 6-4 to recommend denial of rezoning Z-26-18 for the proposed seven-building data-center campus in\u2026",
+"p_binding": "60",
+"next_date": "2026-12-01",
+"updated": "2026-11-30"
+},
 {
 "id": "EV-VI-0492",
 "st": "Virginia",
@@ -308,28 +330,6 @@
 "summary": "On 2026-11-17 the San Marcos City Council voted 6-0 to deny County Line Special Utility District both an extension of its temporary assignment of Edw\u2026",
 "p_binding": "100",
 "next_date": "2026-12-31",
-"updated": "2026-11-28"
-},
-{
-"id": "EV-TE-0395",
-"st": "Texas",
-"juris": "City of Lavon (Collin County)",
-"cls": "B. Regulator-driven",
-"status": "6 Effective and enforceable",
-"summary": "Lavon City Council passed Ordinance 2026-11-03 on second reading on 2026-11-17 (first reading 2026-10-20). It bars city staff from accepting applicat\u2026",
-"p_binding": "100",
-"next_date": "2027-02-15 (approx. expiry)",
-"updated": "2026-11-28"
-},
-{
-"id": "EV-TE-0394",
-"st": "Texas",
-"juris": "City of Denton (Denton County)",
-"cls": "B. Regulator-driven",
-"status": "3 Introduced as legislation or ordinance",
-"summary": "Denton City Council is scheduled to take the second reading and adoption vote on 2026-12-01 on a 90-day moratorium on new commercial data-center deve\u2026",
-"p_binding": "70",
-"next_date": "2026-12-01",
 "updated": "2026-11-28"
 }
 ]

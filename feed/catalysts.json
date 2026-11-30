@@ -1,18 +1,7 @@
 {
-"updated": "2026-11-29T12:20:21.145267+00:00",
-"run_date": "2026-11-29",
+"updated": "2026-11-30T11:49:57.241766+00:00",
+"run_date": "2026-11-30",
 "rows": [
-{
-"date": "2026-11-29",
-"st": "Georgia",
-"county": "Clayton County",
-"id": "PRJ-GE-0161",
-"name": "Digital Realty Fort Gillem Campus",
-"catalyst": "Estimated expiration of Forest Park\u2019s 90-day moratorium; also monitor whether Clayton County extends or allow\u2026",
-"mx": 8,
-"comp": 3.9,
-"mw_hi": 212
-},
 {
 "date": "2026-11-30",
 "st": "Georgia",
@@ -41,7 +30,7 @@
 "county": "Richmond County",
 "id": "PRJ-GE-0182",
 "name": "Nixon Technology Campus",
-"catalyst": "Augusta Commission vote on rezoning Z-26-18 (motion to concur with the Planning Commission denial).",
+"catalyst": "Augusta Commission vote on rezoning Z-26-18 (motion to concur with the Planning Commission denial), 2:00 p.m.\u2026",
 "mx": 6,
 "comp": 5.45,
 "mw_hi": 600
@@ -441,6 +430,17 @@
 "mx": 8,
 "comp": 5.55,
 "mw_hi": 60
+},
+{
+"date": "2026-12-10",
+"st": "Texas",
+"county": "McLennan",
+"id": "PRJ-TE-0655",
+"name": "Lacy Lakeview Data Center District",
+"catalyst": "Scheduled ERCOT/PUCT process updates and project-specific disclosure of annexation, permits, power arrangemen\u2026",
+"mx": 6,
+"comp": 4.95,
+"mw_hi": 925
 }
 ]
 }

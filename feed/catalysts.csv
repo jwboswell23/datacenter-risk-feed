@@ -1,8 +1,7 @@
 date,st,county,id,name,catalyst,mx,comp,mw_hi
-2026-11-29,Georgia,Clayton County,PRJ-GE-0161,Digital Realty Fort Gillem Campus,Estimated expiration of Forest Park’s 90-day moratorium; also monitor whether Clayton County extends or allow…,8,3.9,212
 2026-11-30,Georgia,Rockdale County,PRJ-GE-0338,DC BLOX Atlanta East campus,Reported public-comment period closes for proposed air permit No. 29932; relevance to this campus remains unc…,5,3.25,216
 2026-11-30; 2026-12-10; 2027-01-29,Ohio,Pike,PRJ-OH-0370,PORTS-Pike Technology Campus,USACE provisional notice (2026-11-30); OPSB hearing in Piketon (2026-12-10); USACE final decision (2027-01-29…,8,5.75,10000
-2026-12-01,Georgia,Richmond County,PRJ-GE-0182,Nixon Technology Campus,Augusta Commission vote on rezoning Z-26-18 (motion to concur with the Planning Commission denial).,6,5.45,600
+2026-12-01,Georgia,Richmond County,PRJ-GE-0182,Nixon Technology Campus,"Augusta Commission vote on rezoning Z-26-18 (motion to concur with the Planning Commission denial), 2:00 p.m.…",6,5.45,600
 2026-12-01 (approx.; earth-movement permit),Texas,Hudspeth County,PRJ-TE-0238,Hueco Ranch data center complex (Server…,Hudspeth County judge appointment outcome; mass-earth-movement permit (developer expects 30-45 days from late…,6,4.75,750
 2026-12-01; 2026-12-09,Ohio,Clermont County,PRJ-OH-0493,Crane Data Centers Pierce Township camp…,Pierce Township zoning commission meeting (drafting a prohibition; consultant discussion); trustees 2026-12-0…,9,5.15,300
 2026-12-02,Virginia,Fairfax County,PRJ-VI-0460,Plaza 500 (Edsall Road/Lincolnia) data…,"Fairfax County substation amendment/public-facility hearing, postponed at Dominion’s request for additional m…",6,4.35,50
@@ -39,3 +38,4 @@ date,st,county,id,name,catalyst,mx,comp,mw_hi
 2026-12-10,Texas,Reeves County,PRJ-TE-0513,Microsoft Pecos AI Data Center (Project…,"ERCOT/PUCT scheduled reporting and meeting dates, plus clarification of TCEQ permit status and whether the ca…",8,5.55,2670
 2026-12-10,Texas,Caldwell County,PRJ-TE-0275,Edged Energy Campus,"ERCOT/PUCT audit and large-load process updates, including the scheduled December meeting; separately, confir…",6,3.65,462
 2026-12-10,Texas,Williamson County,PRJ-TE-0216,Blueprint Data Centers Taylor facility,"Scheduled ERCOT/PUCT reporting and meeting, and any update on the statewide audit or the project's interconne…",8,5.55,60
+2026-12-10,Texas,McLennan,PRJ-TE-0655,Lacy Lakeview Data Center District,"Scheduled ERCOT/PUCT process updates and project-specific disclosure of annexation, permits, power arrangemen…",6,4.95,925
