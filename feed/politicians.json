@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T11:49:57.241766+00:00",
+"updated": "2026-11-30T12:17:53.995889+00:00",
 "run_date": "2026-11-30",
 "rows": [
 {
@@ -244,7 +244,7 @@
 "role": "Local permit / zoning authority",
 "tenure": "in_office",
 "weight": 1.5,
-"weight_basis": "Local executive/chair, tier 2: Pierce Township = 1.5% of state tracke\u2026",
+"weight_basis": "Local executive/chair, tier 2: Pierce Township = 1.4% of state tracke\u2026",
 "n": 1,
 "latest_date": "2026-11-18",
 "latest_stance": "-2",
@@ -262,7 +262,7 @@
 "role": "Local permit / zoning authority",
 "tenure": "in_office",
 "weight": 1.5,
-"weight_basis": "Local member, tier 1: Pike County = 48.5% of state tracked MW",
+"weight_basis": "Local member, tier 1: Pike County = 47.8% of state tracked MW",
 "n": 1,
 "latest_date": "2026-11-18",
 "latest_stance": "1",

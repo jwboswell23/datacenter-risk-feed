@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T11:49:57.241766+00:00",
+"updated": "2026-11-30T12:17:53.995889+00:00",
 "run_date": "2026-11-30",
 "rows": [
 {
@@ -73,18 +73,18 @@
 "chg_1w": 0.0,
 "n_officials": 22,
 "w_total": 35.5,
-"n_exposed": 38,
+"n_exposed": 39,
 "n_permitted": 5,
 "n_land": 7,
-"n_contracted": 26,
-"exposed_mw_hi": 14562,
-"exposed_capex_lo": 84.6,
-"exposed_capex_hi": 92.0,
-"b_lo": 7.18,
-"b_hi": 7.59,
+"n_contracted": 27,
+"exposed_mw_hi": 14862,
+"exposed_capex_lo": 87.3,
+"exposed_capex_hi": 95.9,
+"b_lo": 7.31,
+"b_hi": 7.78,
 "pdelay_now": 49.6,
-"headline_delayed_lo": 3.1,
-"headline_delayed_hi": 3.33
+"headline_delayed_lo": 3.16,
+"headline_delayed_hi": 3.42
 }
 ],
 "exposed_stages": "permitted_not_under_construction (20% 12-mo spend), land_controlled_not_permitted (10%), contracted_or_projected (5%)",
